@@ -1,11 +1,11 @@
 {
-    "version": "1.21.1",
+    "version": "1.22.0",
     "description": "Keeps apps, package managers and developer tools up to date with one click.",
     "homepage": "https://hexpulse.vercel.app",
     "license": "MIT",
     "notes": "Run \"hexpulse help\" for the command line. Scoop keeps this copy updated: scoop update hexpulse",
-    "url": "https://github.com/an1lbayram/HexPulse-Releases/releases/download/v1.21.1/HexPulse-1.21.1-full.nupkg#/HexPulse.zip",
-    "hash": "900a3ca882d6b78b5914918e5f0bdeab82af52dab196503f9ae454f3ff2580b9",
+    "url": "https://github.com/an1lbayram/HexPulse-Releases/releases/download/v1.22.0/HexPulse-1.22.0-full.nupkg#/HexPulse.zip",
+    "hash": "820430ef9ca80b13a73a5ce573e8192454390b16dd461244ae54a71ebb6605f5",
     "extract_dir": "lib\\net45",
     "bin": [
         [
